@@ -2,6 +2,7 @@
 
 ## Speaking
 
+- [ODSC AI West 2026 · Evaluating LLM Applications with MLflow](https://odsc.ai/speakers-portfolio/evaluating-llm-applications-with-mlflow/) · [Workshop notes](https://github.com/debu-sinha/mlflow-eval-workshop/blob/main/README.md)
 - [ODSC AI East 2026 (Boston)](https://odsc.com/boston/)
 - [TechFutures 2025 (NYC)](https://github.com/debu-sinha/techfutures-2025-mlops-databricks)
 - [Data Con LA](https://www.youtube.com/watch?v=xPuCCY93BMY)
