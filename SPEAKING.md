@@ -10,7 +10,7 @@
 
 ## Workshops
 
-- [mlflow-eval-workshop](https://github.com/debu-sinha/mlflow-eval-workshop) - Evaluating LLM applications with MLflow (ODSC AI East 2026)
+- [mlflow-eval-workshop](https://github.com/debu-sinha/mlflow-eval-workshop) - Evaluating LLM applications with MLflow ([West 2026 edition](https://github.com/debu-sinha/mlflow-eval-workshop), [East 2026 edition](https://github.com/debu-sinha/mlflow-eval-workshop/tree/odsc-east-2026-final))
 - [databricks-gepa-workshop](https://github.com/debu-sinha/databricks-gepa-workshop) - GEPA prompt optimization on Databricks
 - [databricks-genai-evaluation-workshop](https://github.com/debu-sinha/databricks-genai-evaluation-workshop) - MLflow GenAI tracing, custom scorers, LLM judges
 - [scribd-evaluation-workshop](https://github.com/debu-sinha/scribd-evaluation-workshop) - End-to-end GenAI evaluation on Databricks
