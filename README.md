@@ -8,7 +8,9 @@ I contributed the [MLflow tracking hook for Inspect AI](https://github.com/UKGov
 
 ## Research
 
-**[SycoBench-600](https://aclanthology.org/2026.findings-acl.1759/) · Findings of ACL 2026.** When a user challenges an answer, does the model recognize a good correction or simply agree? I built a 600-example multiple-choice benchmark and compared seven assistants on the 555 questions with results for all seven. Models that readily changed their answers didn’t necessarily distinguish good advice from bad. [Code and evaluation logs](https://github.com/debu-sinha/sycobench-600)
+I contributed the [CodeIPI implementation](https://ukgovernmentbeis.github.io/inspect_evals/evals/ipi_coding_agent/) to Inspect Evals. It tests whether a coding agent can finish a legitimate task while ignoring malicious instructions hidden in project files or issue reports. It runs on [Inspect AI](https://inspect.aisi.org.uk/), the evaluation framework co-developed by the UK AI Security Institute and Meridian Labs.
+
+**[SycoBench-600](https://aclanthology.org/2026.findings-acl.1759/) · Findings of ACL 2026.** When a user challenges an answer, does the model recognize a good correction or simply agree? I built a 600-example multiple-choice benchmark and compared seven assistants on the 555 questions with results for all seven. Models that readily changed their answers didn’t necessarily distinguish good advice from bad. I registered it with Inspect Evals and maintain it as an [external evaluation](https://ukgovernmentbeis.github.io/inspect_evals/evals/sycobench-600/index.html). [Code and evaluation logs](https://github.com/debu-sinha/sycobench-600)
 
 **[The Semantic Illusion](https://arxiv.org/abs/2512.15068) · arXiv preprint.** I tested whether embedding similarity could detect hallucinations in retrieval-augmented answers. At the target coverage, the embedding detector flagged every faithful answer in the HaluEval experiment. A GPT-4 judge flagged 7% on the same data.
 
